@@ -1,0 +1,4 @@
+guard.log
+__pycache__/
+*.pyc
+DRAFT_*.md

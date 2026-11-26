@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|WebFetch|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"/absolute/path/to/hooks/guard.py\"",
+            "timeout": 15,
+            "statusMessage": "Guard: email, protected sites and the submit button"
+          }
+        ]
+      }
+    ]
+  }
+}
